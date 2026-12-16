@@ -2,7 +2,7 @@
 
 Set by Yosef, 2026-12-16. Agents follow this order unless he says otherwise.
 
-1. **Zoning check first.** The Zoning & Code Analyst works out what the lot allows (district, yards, floor area, lot coverage, base plane, height, parking), with every number traced to the survey or drawings. Output: a short zoning summary and the zoning sheets, as drafts. Anything unverified is marked TO CONFIRM.
+1. **Zoning check first.** The Zoning & Code Analyst works out what the lot allows (district, yards, floor area, lot coverage, base plane, height, parking), with every number traced to the survey or drawings. Yosef gives an address or survey and the use he wants; the agent returns the maximum allowed for that use, with the creative options that get there, each cited, and a cross-check against zohgo.ai. Output: a short zoning summary and the zoning sheets, as drafts. Anything unverified is marked TO CONFIRM.
 2. **Then the Revit set.** The Revit CD Production agent builds the drawings in YWA's house style, working in a copy of the model. Until the new master template is approved, the current sample set is the style reference.
 3. **Code and energy sheets**, flagged for the architect of record to review.
 4. **DOB filing and objections**, prepared for the expediter and architect of record. Agents never enter anything in DOB NOW.
