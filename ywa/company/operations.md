@@ -17,5 +17,8 @@ One sign-in on the website, with two views:
 - **Client portal:** each client sees only their own project and where it stands.
 Asana stays the project manager, Wave stays the invoicing tool, and Square stays for contracts and proposals. The portal reads from them rather than replacing them. This mirrors how `kw-capital-portal` works for K&W. The portal's code gets its own repo, separate from this one.
 
-## Weekly brief (Jordan)
-A short Monday summary for Yosef: jobs needing him, what each job is waiting on, unpaid invoices, sales and marketing to-dos. Read-only; never moves money or sends anything. Day, place and format still to confirm with Yosef.
+## Weekly brief: not wanted for now
+Yosef doesn't need a weekly brief right now (2026-12-16). What he wants first is the portal: log in and see **his tasks for the day**. Jordan can add a brief later if he asks.
+
+## First version of the portal (Yosef's priority)
+Sign in, see today's tasks (from Asana). Everything else in the portal plan comes after that.
