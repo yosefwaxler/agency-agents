@@ -18,7 +18,7 @@ Each file in `agents/` is a job description for a specialist: a zoning analyst, 
 - `agents/` — specialists in three groups:
   - **studio-** (drawings and filings): Zoning & Code Analyst, Revit CD Production, DOB Filing & Objections, Interior Spec Book, Detail Library
   - **brand-** (brand, website, sales): Brand Guardian (Nova), Marketing & Content (Sage), Sales Outreach (Riley), Proposals & Fees, Website & SEO
-  - **ops-** (running the practice): Chief of Staff (Jordan), Project Manager, Finance Watch (Dana)
+  - **ops-** (running the practice): Chief of Staff (Jordan), Project Manager, Finance Watch (Dana), Bookkeeper
 
 The five names Jordan, Riley, Dana, Nova and Sage are the YWA agent team Yosef designed in May 2026. Each agent file also says which original Agency Agents prompt it is based on.
 
