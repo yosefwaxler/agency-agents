@@ -12,3 +12,5 @@ At every step Yosef approves before anything changes in a drawing file or goes o
 
 ## The Revit master template
 A separate, firm-wide project: a new YWA master template built one sheet at a time (G-001 cover and code, A-101 floor plan, A-501/601 wall sections and details, ID-201 interiors). Each sheet is approved by Yosef before its rules are copied to the rest. `YWA_Template_v22.rvt` is reference only, for its floor-plan wall graphics.
+
+Yosef will redo the template himself, sheet by sheet, when he has time. The rule for that work: **everything the agent does is explained**, so he can edit it on later projects. The agent works in plain, standard Revit features and writes a short "how this works" note for each sheet.
