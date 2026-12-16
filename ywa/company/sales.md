@@ -19,6 +19,14 @@ Until now YWA chased **developers and multi-family projects in NYC**, aiming for
 ## Service area (set 2026-12-16)
 Lakewood, Jackson, Toms River and Deal, NJ, plus the surrounding areas. Existing NYC clients and jobs continue as before.
 
+## How we get the first high-end client (set 2026-12-16)
+Yosef gets work by word of mouth only, and has not yet landed the high-end custom home he wants. Everything should sound established and confident, **built only from real work**:
+- Lead with his real residential and interior projects (with client permission), his renders and spec books, and his multi-family and NYC experience, which shows he handles complex jobs.
+- Show the process and the care: the zoning check, the explained drawings, the finished interiors.
+- Never claim a project, client, award or testimonial that doesn't exist, and never present other people's work as YWA's. The first custom home gets won by showing the best real work well.
+- Ask past clients for a referral or a short review, then use it with their permission.
+- Let word of mouth work harder: a short "know someone building a home?" note to past clients, builders and realtors.
+
 ## Rules (on top of `guardrails.md`)
 - Never mention a property's zoning, buildable area or development potential in outreach.
 - Don't promise results, prices or timelines. Fee numbers come from Yosef only.
