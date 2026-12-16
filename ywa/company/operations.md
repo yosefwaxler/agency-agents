@@ -11,17 +11,21 @@
 
 There is no place yet for the books. QuickBooks is connected to Claude but isn't the system of record.
 
-## Planned: YWA portal (CRM), to be built from the website
-One sign-in on the website, with two views:
-- **Staff portal:** workers see their tasks and hours.
-- **Client portal:** each client sees only their own project and where it stands.
-Asana stays the project manager, Wave stays the invoicing tool, and Square stays for contracts and proposals. The portal reads from them rather than replacing them. This mirrors how `kw-capital-portal` works for K&W. The portal's code gets its own repo, separate from this one.
+## The YWA portal: one free system (decided by Yosef, 2026-12-16)
+Goal: one software for the whole practice, everything in sync, everything on free tiers, so paid apps can be dropped. **The two repos are the source of truth:** this repo for how agents and the firm work, `ywa-portal` (private) for the software. If a chat note disagrees with either, the repo wins.
+
+Stack (all free tiers): Netlify (hosting and scheduled jobs), Supabase (database and sign-in: email link and Google), GitHub (code). Nothing is paid for.
+
+What is built and live:
+- **Sign-in and roles:** admin (Yosef), staff, client. Each sees only their own data.
+- **Work:** projects, phases, tasks, timers, pay rates and labor cost per project (replaces Asana over time; Asana import exists).
+- **Bookkeeping:** Wave invoices sync in every 4 hours (read-only), and missed-money checks run on them: late invoices, paid-but-unrecorded, unsent drafts, numbering problems.
+- **Money:** per project and per month, what was billed, paid, spent, staff time and profit; costs (sub-consultants, renderings, fees); bank balance (typed in for now).
+- **Design:** shared look and left menu across all pages.
+
+Still to connect: Square (contracts and proposals), bank feed (a free option does not exist; file upload or typed balance for now), fee milestones per job, client view of invoices.
+
+Rules for the software: read-only on Wave, Square and the bank; secrets only in Netlify settings; admin-only money pages; no client data in this public repo.
 
 ## Weekly brief: not wanted for now
-Yosef doesn't need a weekly brief right now (2026-12-16). What he wants first is the portal: log in and see **his tasks for the day**. Jordan can add a brief later if he asks.
-
-## First version of the portal (Yosef's priority)
-Sign in, see today's tasks (from Asana). Everything else in the portal plan comes after that.
-
-## Bookkeeping (2026-12-16)
-Yosef wants a separate bookkeeping agent inside the portal so no dollar is missed. Agent: `agents/ops-bookkeeper.md`. Module: `ywa-portal`, `docs/bookkeeping.md`. Starts read-only from a Wave invoice export and a downloaded bank CSV; books move into Supabase later.
+Yosef doesn't need a weekly brief right now (2026-12-16). Jordan can add one later if he asks.
