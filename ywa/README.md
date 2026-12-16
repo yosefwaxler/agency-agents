@@ -13,6 +13,7 @@ Each file in `agents/` is a job description for a specialist: a zoning analyst, 
 - `company/brand.md` — the YWA colors, style rules and open brand decisions
 - `company/workflow.md` — the order a job runs in (zoning check first, then the Revit set)
 - `company/marketing.md` — channels, content types and rules for marketing
+- `company/sales.md` — who we sell to (custom high-end homes, Lakewood NJ), the pipeline and the rules
 - `agents/` — specialists in three groups:
   - **studio-** (drawings and filings): Zoning & Code Analyst, Revit CD Production, DOB Filing & Objections, Interior Spec Book, Detail Library
   - **brand-** (brand, website, sales): Brand Guardian (Nova), Marketing & Content (Sage), Sales Outreach (Riley), Proposals & Fees, Website & SEO
