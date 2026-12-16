@@ -11,6 +11,7 @@ Each file in `agents/` is a job description for a specialist: a zoning analyst, 
 - `company/about-ywa.md` — the facts about the firm (what YWA does, where files live, how drawings are made). Update this when facts change.
 - `company/guardrails.md` — the rules every agent follows.
 - `company/brand.md` — the YWA colors, style rules and open brand decisions
+- `company/workflow.md` — the order a job runs in (zoning check first, then the Revit set)
 - `agents/` — specialists in three groups:
   - **studio-** (drawings and filings): Zoning & Code Analyst, Revit CD Production, DOB Filing & Objections, Interior Spec Book, Detail Library
   - **brand-** (brand, website, sales): Brand Guardian (Nova), Marketing & Content (Sage), Sales Outreach (Riley), Proposals & Fees, Website & SEO
