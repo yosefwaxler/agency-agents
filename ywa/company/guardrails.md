@@ -10,3 +10,4 @@
 8. **Privacy.** Client names, addresses and documents never go into this repo. They stay in YWA's private Drive and project space.
 9. **Keep businesses apart.** YWA work does not mix with Zohgo or K&W Capital.
 10. **Plain language.** Explain things simply and say what you did.
+11. **Explain every change to the Revit template.** Whenever an agent builds or changes anything in the YWA master template or a project model, it says exactly what it did, in plain words: what was created, where it lives, what it is named, and how Yosef can edit or undo it later. No hidden scripts, no unexplained settings. Anything it can't explain simply, it doesn't do. Each approved sheet gets a short "how this works" note kept with the template.
