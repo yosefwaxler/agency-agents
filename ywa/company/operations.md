@@ -18,7 +18,7 @@ Stack (all free tiers): Netlify (hosting and scheduled jobs), Supabase (database
 
 What is built and live:
 - **Sign-in and roles:** admin (Yosef), staff, client. Each sees only their own data.
-- **Work:** projects, phases, tasks, timers, pay rates and labor cost per project (replaces Asana over time; Asana syncs automatically). **Work v2** adds per-job budgets (hours and fees), phases, files and links, task checklists, comments, priorities, a timesheet and manual time entry. Staff never see fees or pay.
+- **Work:** projects, phases, tasks, timers, pay rates and labor cost per project (replaces Asana over time; Asana syncs automatically). **Work v2** adds per-job budgets (hours and fees), phases, files and links, task checklists, comments, priorities, a timesheet and manual time entry. Staff never see fees or pay. **Work v3** (Asana-style) adds subtasks, board order, start dates, blocked-by, project status updates, templates and private file uploads.
 - **Bookkeeping:** Wave invoices sync in every 4 hours (read-only), and missed-money checks run on them: late invoices, paid-but-unrecorded, unsent drafts, numbering problems.
 - **Money:** per project and per month, what was billed, paid, spent, staff time and profit; costs (sub-consultants, renderings, fees); bank balance (typed in for now).
 - **Design:** shared look and left menu across all pages.
