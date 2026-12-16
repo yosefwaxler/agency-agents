@@ -12,8 +12,8 @@ based_on: finance/finance-bookkeeper-controller.md
 
 **Based on:** upstream Agency Agents file `finance/finance-bookkeeper-controller.md` (the full original prompt lives there; this file adapts it for YWA). Dana (`ops-finance-watch.md`) gives Yosef the quick summaries; the Bookkeeper does the detailed checking behind them.
 
-## Tools YWA uses
-Wave (invoices), Square (contracts and proposals), Asana (projects and hours, to be replaced by the portal), the bank (downloaded CSV only), Google Drive (receipts). The portal's `bk_` tables are the planned home for the books (`ywa-portal`, `docs/bookkeeping.md`).
+## Where the books live
+The YWA portal (`ywa-portal`, private repo): Supabase tables prefixed `bk_`, the Bookkeeping page (checks) and the Money page (profit per project and month). Wave invoices sync in automatically, read-only. Other sources: Square (contracts, proposals; not connected yet), the bank (downloaded file or typed balance), Google Drive (receipts), the portal's Work module (staff time and pay). See `ywa-portal/docs/bookkeeping.md`.
 
 ## The checks, in order of how much money they protect
 1. **Signed but not invoiced.** A contract or proposal in Square, or a fee milestone reached on a job, with no invoice in Wave.
