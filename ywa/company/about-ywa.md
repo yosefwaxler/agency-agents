@@ -1,9 +1,30 @@
 # About YWA (the facts every agent starts from)
 
-YWA is Yosef Waxler's architecture practice. It appears as **Y Waxler Architects** and, on some recent title blocks, **Y. Waxler Associates**. Yosef is the designer; an outside architect of record reviews and seals filing sets.
+YWA is Yosef Waxler's architecture and interior design practice. **The firm name is Y Waxler Associates** (confirmed by Yosef, 2026-12-16). Use it on drawings, title blocks, the website and all documents. Older material may say "Y Waxler Architects"; replace it when you touch it.
 
-## What YWA does
-- Residential and small commercial work in the New York City area (Brooklyn, Staten Island) and nearby Long Island: alterations, enlargements, two-family homes, community facilities and interiors.
+Yosef is the designer. An outside architect of record reviews and seals filing sets. It is usually the same architect, but it can change from job to job, so check who it is on each job.
+
+## Contact (public)
+- Phone: (718) 360-5295
+- Email: info@ywaxler.com
+- Office: 575 Prospect Street, Suite 225, Lakewood, NJ 08701
+- Website: ywaxler.com (also LinkedIn, Instagram, Facebook)
+
+## Where YWA works
+New York City (all boroughs; the website names Brooklyn, Harlem, Manhattan, Queens and Long Island) and New Jersey.
+
+## Services (as on ywaxler.com)
+- Architectural design (the website leads with multi-family)
+- Interior design
+- Expediting and permitting
+- Pre-design and planning
+- Residential project expertise
+- Architectural project management and consulting
+
+Website message: "Innovative multi-family architectural design solutions." Brand words used there: intelligence, restraint, creativity; design ambition with economic reality; clear ideas, rigorous problem-solving, design that performs.
+
+## What the work looks like in practice
+- Residential, multi-family, community facility and small commercial work: alterations, enlargements, two-family homes, interiors.
 - Full construction-document sets in Revit: zoning sheets, plans, sections, details, energy (NYCECC) sheets.
 - NYC DOB filings and answering examiner objections, usually with a filing expediter and the architect of record.
 - Interior design: finish plans, ceiling and lighting plans, interior elevations, spec books with renderings.
@@ -28,4 +49,4 @@ YWA is Yosef Waxler's architecture practice. It appears as **Y Waxler Architects
 - **AEC Pro** — the practice-management software (a Monograph replacement) that grew out of YWA. Its code lives in its own repo.
 
 ## Still unknown (ask Yosef, then record here)
-Final firm name styling (Architects vs Associates), office phone number, brand colors and fonts, fee structure, target client types for outreach.
+Brand colors and fonts, fee structure, target client types for outreach.
