@@ -1,4 +1,4 @@
-# YWA agent layer (Y Waxler Architects / Y. Waxler Associates)
+# YWA agent layer (Y Waxler Associates)
 
 This folder turns the Agency Agents library (the rest of this repo) into the team that helps run YWA, Yosef Waxler's architecture practice. **This repo is the source of truth** for how YWA's agents work. If it conflicts with a chat note, the repo wins.
 
