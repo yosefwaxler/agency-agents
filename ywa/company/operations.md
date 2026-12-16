@@ -22,3 +22,6 @@ Yosef doesn't need a weekly brief right now (2026-12-16). What he wants first is
 
 ## First version of the portal (Yosef's priority)
 Sign in, see today's tasks (from Asana). Everything else in the portal plan comes after that.
+
+## Bookkeeping (2026-12-16)
+Yosef wants a separate bookkeeping agent inside the portal so no dollar is missed. Agent: `agents/ops-bookkeeper.md`. Module: `ywa-portal`, `docs/bookkeeping.md`. Starts read-only from a Wave invoice export and a downloaded bank CSV; books move into Supabase later.
